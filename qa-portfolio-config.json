@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "meta": {
+    "title": "Zidane Zahran | Software Quality Assurance Portfolio",
+    "description": "Portofolio Software Quality Assurance, Manual & Automation Testing, serta Project Documentation.",
+    "version": "1.0.0",
+    "deploymentPlatform": "GitHub Pages"
+  },
+  "profile": {
+    "fullName": "Zidane Zahran Lazuar Purnomo",
+    "headline": "Software Quality Assurance | Project Documentation | Fullstack Web Development",
+    "location": "Daerah Istimewa Yogyakarta, Indonesia",
+    "avatarImage": "./assets/images/profile-photo.jpg",
+    "resumePdf": "./assets/docs/CV-Zidane-Zahran.pdf",
+    "summary": "Lulusan Sarjana Informatika UIN Sunan Kalijaga (IPK 3.67/4.00 - Cumlaude) dengan fokus pada Rekayasa Perangkat Lunak dan Software Quality Assurance (SQA). Berpengalaman menyusun dokumen SRS, ERD, pengujian manual dan otomatis (JMeter, Postman, Selenium), serta analisis kualitas kode berbasis model McCall dan ISO/IEC 25010.",
+    "contact": {
+      "email": "zidanezahran6@gmail.com",
+      "phone": "+62 857 9994 4782",
+      "linkedin": "https://linkedin.com/in/zidane-zahran",
+      "github": "https://github.com/USERNAME_GITHUB_ANDA"
+    }
+  },
+  "skills": [
+    {
+      "category": "Testing Tools",
+      "items": [
+        "Apache JMeter",
+        "Postman",
+        "Selenium WebDriver"
+      ]
+    },
+    {
+      "category": "Test Management & Bug Tracking",
+      "items": [
+        "Jira",
+        "Trello",
+        "TestNG",
+        "Qase"
+      ]
+    },
+    {
+      "category": "Software Quality Standards",
+      "items": [
+        "McCall Software Quality Model",
+        "ISO/IEC 25010",
+        "Halstead Metrics"
+      ]
+    },
+    {
+      "category": "Development & Databases",
+      "items": [
+        "JavaScript (ES6+)",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MySQL",
+        "Java",
+        "SQL",
+        "Git & GitHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "sistem-rekap-spp",
+      "title": "Sistem Rekap SPP SMPIT Darul Hikmah",
+      "period": "Agustus – Oktober 2026",
+      "role": "Fullstack Developer & Software Quality Assurance",
+      "overview": "Digitalisasi dan otomatisasi pengelolaan administrasi pembayaran SPP secara terpusat untuk Kepala Bagian Keuangan sekolah, disertai pengujian menyeluruh berbasis dokumen SRS dan pengujian API.",
+      "techStack": [
+        "React.js (Vite)",
+        "Node.js",
+        "Express.js",
+        "MySQL",
+        "RESTful API",
+        "JMeter"
+      ],
+      "media": {
+        "thumbnail": "./assets/images/spp-thumbnail.png",
+        "erdDiagram": "./assets/images/spp-erd-diagram.png",
+        "screenshots": [
+          {
+            "caption": "Tampilan Dashboard Rekap Pembayaran SPP",
+            "src": "./assets/images/spp-dashboard.png"
+          },
+          {
+            "caption": "Hasil Eksekusi Load & API Testing di JMeter",
+            "src": "./assets/images/spp-jmeter-summary.png"
+          },
+          {
+            "caption": "Contoh Dokumentasi Bug Report di Jira/Trello",
+            "src": "./assets/images/spp-bug-report.png"
+          }
+        ],
+        "demoGif": "./assets/gifs/spp-e2e-flow.gif"
+      },
+      "qaArtifacts": {
+        "srsDocument": "./assets/docs/SRS-Sistem-Rekap-SPP.pdf",
+        "testPlanAndCasesSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_TEST_CASE",
+        "bugReportSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_BUG_REPORT",
+        "jmeterHtmlReport": "./reports/spp-jmeter-dashboard/index.html",
+        "jmeterTestPlanFile": "./assets/qa-files/spp-api-crud-test.jmx",
+        "githubRepo": "https://github.com/USERNAME_GITHUB_ANDA/sistem-rekap-spp-qa"
+      },
+      "highlights": [
+        "Menyusun dokumen formal Software Requirements Specification (SRS) dan Entity-Relationship Diagram (ERD) sebagai acuan validasi fitur.",
+        "Melaksanakan pengujian manual end-to-end pada alur pencatatan pembayaran, validasi tagihan, dan rekapitulasi laporan keuangan.",
+        "Menguji performa dan fungsionalitas CRUD seluruh endpoint RESTful API menggunakan Apache JMeter."
+      ]
+    },
+    {
+      "id": "js-conciseness-analyzer",
+      "title": "JavaScript Conciseness Analyzer (VS Code Extension)",
+      "period": "Januari – Mei 2026",
+      "role": "Creator & Static Analysis QA Engineer",
+      "overview": "Ekstensi Visual Studio Code untuk mengukur kualitas internal dan keringkasan kode JavaScript berdasarkan McCall Software Quality Factor serta Halstead Metrics. Telah meraih lebih dari 1.200 unduhan di Open VSX Registry.",
+      "techStack": [
+        "JavaScript (ES6+)",
+        "VS Code Extension API",
+        "Node.js",
+        "Acorn AST Parser"
+      ],
+      "media": {
+        "thumbnail": "./assets/images/js-analyzer-thumbnail.png",
+        "screenshots": [
+          {
+            "caption": "Hasil Analisis Skor Keringkasan Kode di Panel VS Code",
+            "src": "./assets/images/js-analyzer-output.png"
+          },
+          {
+            "caption": "Perbandingan Perhitungan Manual vs Output Ekstensi",
+            "src": "./assets/images/js-analyzer-validation-table.png"
+          }
+        ],
+        "demoGif": "./assets/gifs/js-analyzer-demo.gif"
+      },
+      "qaArtifacts": {
+        "openVsxMarketplaceUrl": "https://open-vsx.org/extension/USERNAME_ANDA/javascript-conciseness-analyzer",
+        "validationSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_VALIDASI_METRIK",
+        "testDatasetRepo": "https://github.com/USERNAME_GITHUB_ANDA/js-conciseness-test-samples",
+        "githubRepo": "https://github.com/USERNAME_GITHUB_ANDA/javascript-conciseness-analyzer"
+      },
+      "highlights": [
+        "Mengimplementasikan parsing Abstract Syntax Tree (AST) menggunakan Acorn untuk mengekstrak operator dan operan JavaScript secara akurat.",
+        "Melakukan white-box testing dengan berbagai sampel kode (edge cases) untuk memverifikasi akurasi rumus Halstead Metrics dan skor McCall."
+      ]
+    },
+    {
+      "id": "qa-automation-sandbox",
+      "title": "QA Automation & API Testing Showcase",
+      "period": "2026",
+      "role": "QA Automation Engineer",
+      "overview": "Kumpulan skrip pengujian otomatis UI dan API untuk mendemonstrasikan penerapan Selenium WebDriver, Postman, dan TestNG dalam alur pengujian regresi.",
+      "techStack": [
+        "Selenium WebDriver",
+        "Java",
+        "TestNG",
+        "Postman",
+        "Qase"
+      ],
+      "media": {
+        "thumbnail": "./assets/images/automation-thumbnail.png",
+        "screenshots": [
+          {
+            "caption": "Struktur Test Suite dan Test Run di Qase",
+            "src": "./assets/images/qase-test-suite.png"
+          },
+          {
+            "caption": "Hasil Eksekusi Assertion API di Postman",
+            "src": "./assets/images/postman-test-results.png"
+          }
+        ],
+        "demoGif": "./assets/gifs/selenium-automation-run.gif"
+      },
+      "qaArtifacts": {
+        "postmanCollectionJson": "./assets/qa-files/api-test-collection.postman_collection.json",
+        "testngHtmlReport": "./reports/testng-report/index.html",
+        "seleniumScriptRepo": "https://github.com/USERNAME_GITHUB_ANDA/selenium-testng-showcase"
+      },
+      "highlights": [
+        "Mengotomatiskan skenario uji fungsional web menggunakan Selenium WebDriver dan TestNG.",
+        "Membangun koleksi pengujian API otomatis dengan skrip assertion status code, struktur JSON, dan response time di Postman."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "UIN Sunan Kalijaga Yogyakarta",
+      "degree": "Sarjana Komputer (S.Kom) – Program Studi Informatika",
+      "period": "September 2022 – Agustus 2026",
+      "gpa": "3.67 / 4.00 (Predikat Cumlaude)"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Test Automation for Complete Beginners",
+      "issuer": "NezamAcademy, Udemy",
+      "year": "2026",
+      "certificateImage": "./assets/images/cert-test-automation.png"
+    },
+    {
+      "name": "The Complete 2026 Software Testing Bootcamp",
+      "issuer": "Udemy",
+      "year": "2026",
+      "certificateImage": "./assets/images/cert-software-testing.png"
+    },
+    {
+      "name": "Gemini Certified Student",
+      "issuer": "Google for Education",
+      "year": "2026",
+      "certificateImage": "./assets/images/cert-gemini-student.png"
+    },
+    {
+      "name": "The Complete Full-Stack Web Development Bootcamp",
+      "issuer": "AppBrewery, Udemy",
+      "year": "2026",
+      "certificateImage": "./assets/images/cert-fullstack-web.png"
+    }
+  ],
+  "assetFolderGuide": {
+    "description": "Simpan file dan foto Anda sesuai path di bawah ini agar langsung terbaca oleh komponen web portofolio:",
+    "directories": {
+      "./assets/images/": "Foto profil, diagram ERD, screenshot aplikasi, hasil JMeter, dan gambar sertifikat",
+      "./assets/gifs/": "Rekaman layar singkat (.gif) demo ekstensi VS Code dan eksekusi Selenium",
+      "./assets/docs/": "File PDF CV dan dokumen SRS",
+      "./assets/qa-files/": "File asli JMeter (.jmx) dan ekspor koleksi Postman (.json)",
+      "./reports/": "Folder lengkap hasil generate HTML Report dari JMeter dan TestNG"
+    }
+  }
+}
