@@ -16,27 +16,18 @@
     "contact": {
       "email": "zidanezahran6@gmail.com",
       "phone": "+62 857 9994 4782",
-      "linkedin": "https://linkedin.com/in/zidane-zahran",
-      "github": "https://github.com/USERNAME_GITHUB_ANDA"
+      "linkedin": "https://www.linkedin.com/in/zidane-zahran-lazuar-purnomo-311483299/",
+      "github": "https://github.com/Zdnzahran/portofolio"
     }
   },
   "skills": [
     {
       "category": "Testing Tools",
-      "items": [
-        "Apache JMeter",
-        "Postman",
-        "Selenium WebDriver"
-      ]
+      "items": ["Apache JMeter", "Postman", "Selenium WebDriver"]
     },
     {
       "category": "Test Management & Bug Tracking",
-      "items": [
-        "Jira",
-        "Trello",
-        "TestNG",
-        "Qase"
-      ]
+      "items": ["Jira", "Trello", "TestNG", "Qase"]
     },
     {
       "category": "Software Quality Standards",
@@ -98,7 +89,7 @@
         "srsDocument": "./assets/docs/SRS-Sistem-Rekap-SPP.pdf",
         "testPlanAndCasesSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_TEST_CASE",
         "bugReportSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_BUG_REPORT",
-        "jmeterHtmlReport": "./reports/spp-jmeter-dashboard/index.html",
+        "jmeterHtmlReport": "./reports/spp-jmeter-dashboard/SPPDH%20laporan%20uji%20API-jmeter/index.html",
         "jmeterTestPlanFile": "./assets/qa-files/spp-api-crud-test.jmx",
         "githubRepo": "https://github.com/USERNAME_GITHUB_ANDA/sistem-rekap-spp-qa"
       },
@@ -151,13 +142,7 @@
       "period": "2026",
       "role": "QA Automation Engineer",
       "overview": "Kumpulan skrip pengujian otomatis UI dan API untuk mendemonstrasikan penerapan Selenium WebDriver, Postman, dan TestNG dalam alur pengujian regresi.",
-      "techStack": [
-        "Selenium WebDriver",
-        "Java",
-        "TestNG",
-        "Postman",
-        "Qase"
-      ],
+      "techStack": ["Selenium WebDriver", "Java", "TestNG", "Postman", "Qase"],
       "media": {
         "thumbnail": "./assets/images/automation-thumbnail.png",
         "screenshots": [

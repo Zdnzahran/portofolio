@@ -14,7 +14,7 @@ Taruh file dengan nama dan lokasi berikut supaya langsung terbaca. Jika ingin me
 | `assets/gifs/` | `spp-e2e-flow.gif`, `js-analyzer-demo.gif`, `selenium-automation-run.gif` |
 | `assets/docs/` | `CV-Zidane-Zahran.pdf`, `SRS-Sistem-Rekap-SPP.pdf` |
 | `assets/qa-files/` | `spp-api-crud-test.jmx`, `api-test-collection.postman_collection.json` |
-| `reports/spp-jmeter-dashboard/` | Seluruh isi laporan HTML JMeter, termasuk `index.html` |
+| `reports/spp-jmeter-dashboard/SPPDH laporan uji API-jmeter/` | Seluruh isi laporan HTML JMeter, termasuk `index.html` |
 | `reports/testng-report/` | Seluruh isi laporan HTML TestNG, termasuk `index.html` |
 
 Folder di atas sudah tersedia. File `.gitkeep` hanya menjaga folder kosong tetap ikut terunggah; boleh dihapus setelah folder berisi aset.

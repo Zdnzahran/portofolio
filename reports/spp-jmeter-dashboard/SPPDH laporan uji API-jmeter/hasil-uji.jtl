@@ -1,0 +1,29 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1795864749806,393,Login bendahara,200,OK,Alur API end-to-end 1-1,text,true,,624,263,1,1,http://127.0.0.1:4000/api/auth/login,390,0,16
+1795864750201,2,Baca sesi bendahara,200,OK,Alur API end-to-end 1-1,text,true,,243,372,1,1,http://127.0.0.1:4000/api/auth/me,2,0,0
+1795864750204,325,Daftar kelas,200,OK,Alur API end-to-end 1-1,text,true,,430,370,1,1,http://127.0.0.1:4000/api/kelas,325,0,0
+1795864750529,295,Buat kelas uji,201,Created,Alur API end-to-end 1-1,text,true,,303,447,1,1,http://127.0.0.1:4000/api/kelas,295,0,0
+1795864750847,82,Ubah kelas uji,200,OK,Alur API end-to-end 1-1,text,true,,269,442,1,1,http://127.0.0.1:4000/api/kelas/4,82,0,0
+1795864750931,35,Daftar golongan SPP,200,OK,Alur API end-to-end 1-1,text,true,,1236,368,1,1,http://127.0.0.1:4000/api/spp,35,0,0
+1795864750967,166,Buat golongan SPP bulanan,201,Created,Alur API end-to-end 1-1,text,true,,316,480,1,1,http://127.0.0.1:4000/api/spp,166,0,0
+1795864751134,107,Ubah golongan SPP bulanan,200,OK,Alur API end-to-end 1-1,text,true,,320,472,1,1,http://127.0.0.1:4000/api/spp/21,107,0,0
+1795864751241,155,Buat golongan SPP pengembangan,201,Created,Alur API end-to-end 1-1,text,true,,328,492,1,1,http://127.0.0.1:4000/api/spp,155,0,0
+1795864751398,144,Buat golongan SPP tahunan,201,Created,Alur API end-to-end 1-1,text,true,,318,481,1,1,http://127.0.0.1:4000/api/spp,144,0,0
+1795864751543,966,Buat siswa uji,201,Created,Alur API end-to-end 1-1,text,true,,1231,559,1,1,http://127.0.0.1:4000/api/siswa,966,0,0
+1795864752510,161,Detail siswa dan ringkasan tagihan,200,OK,Alur API end-to-end 1-1,text,true,,1494,372,1,1,http://127.0.0.1:4000/api/siswa/5,161,0,0
+1795864752672,124,Cari siswa,200,OK,Alur API end-to-end 1-1,text,true,,937,381,1,1,http://127.0.0.1:4000/api/siswa?q=JM-Siswa,124,0,0
+1795864752796,625,Ubah data siswa,200,OK,Alur API end-to-end 1-1,text,true,,749,535,1,1,http://127.0.0.1:4000/api/siswa/5,625,0,0
+1795864753421,216,Tandai siswa lulus,200,OK,Alur API end-to-end 1-1,text,true,,749,419,1,1,http://127.0.0.1:4000/api/siswa/5/status,216,0,0
+1795864753637,405,Aktifkan kembali siswa uji,200,OK,Alur API end-to-end 1-1,text,true,,749,419,1,1,http://127.0.0.1:4000/api/siswa/5/status,405,0,0
+1795864754043,138,Laporan sisa tagihan,200,OK,Alur API end-to-end 1-1,text,true,,769,431,1,1,http://127.0.0.1:4000/api/laporan/sisa-tagihan?siswa_id=5&hanya_menunggak=false&status=aktif,138,0,0
+1795864754182,84,Daftar pembayaran,200,OK,Alur API end-to-end 1-1,text,true,,864,386,1,1,http://127.0.0.1:4000/api/pembayaran?per_page=8,84,0,0
+1795864754267,372,Catat pembayaran bulanan,201,Created,Alur API end-to-end 1-1,text,true,,945,489,1,1,http://127.0.0.1:4000/api/pembayaran,372,0,0
+1795864754640,77,Filter pembayaran per siswa,200,OK,Alur API end-to-end 1-1,text,true,,503,386,1,1,http://127.0.0.1:4000/api/pembayaran?siswa_id=5,77,0,0
+1795864754718,378,Ubah pembayaran,200,OK,Alur API end-to-end 1-1,text,true,,951,474,1,1,http://127.0.0.1:4000/api/pembayaran/60003,378,0,0
+1795864755096,83,Hapus pembayaran uji,204,No Content,Alur API end-to-end 1-1,,true,,111,403,1,1,http://127.0.0.1:4000/api/pembayaran/60003,0,0,0
+1795864755180,98,Hapus siswa uji,204,No Content,Alur API end-to-end 1-1,,true,,111,394,1,1,http://127.0.0.1:4000/api/siswa/5,0,0,0
+1795864755278,121,Hapus golongan SPP tahunan uji,204,No Content,Alur API end-to-end 1-1,,true,,111,393,1,1,http://127.0.0.1:4000/api/spp/23,0,0,0
+1795864755400,124,Hapus golongan SPP pengembangan uji,204,No Content,Alur API end-to-end 1-1,,true,,111,393,1,1,http://127.0.0.1:4000/api/spp/22,0,0,0
+1795864755525,119,Hapus golongan SPP bulanan uji,204,No Content,Alur API end-to-end 1-1,,true,,111,393,1,1,http://127.0.0.1:4000/api/spp/21,0,0,0
+1795864755645,116,Hapus kelas uji,204,No Content,Alur API end-to-end 1-1,,true,,111,394,1,1,http://127.0.0.1:4000/api/kelas/4,0,0,0
+1795864755762,2,Logout,204,No Content,Alur API end-to-end 1-1,,true,,202,396,1,1,http://127.0.0.1:4000/api/auth/logout,0,0,0
