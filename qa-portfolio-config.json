@@ -10,14 +10,14 @@
     "fullName": "Zidane Zahran Lazuar Purnomo",
     "headline": "Software Quality Assurance | Project Documentation | Fullstack Web Development",
     "location": "Daerah Istimewa Yogyakarta, Indonesia",
-    "avatarImage": "./assets/images/profile-photo.jpg",
+    "avatarImage": "./assets/images/profile-photo.png",
     "resumePdf": "./assets/docs/CV-Zidane-Zahran.pdf",
-    "summary": "Lulusan Sarjana Informatika UIN Sunan Kalijaga (IPK 3.67/4.00 - Cumlaude) dengan fokus pada Rekayasa Perangkat Lunak dan Software Quality Assurance (SQA). Berpengalaman menyusun dokumen SRS, ERD, pengujian manual dan otomatis (JMeter, Postman, Selenium), serta analisis kualitas kode berbasis model McCall dan ISO/IEC 25010.",
+    "summary": "Lulusan Sarjana Informatika UIN Sunan Kalijaga dengan profil lulusan Rekayasa Perangkat Lunak dan minat berkarier di bidang Software Quality Assurance (SQA).\nMemiliki pemahaman dalam proses pengembangan perangkat lunak, penyusunan Software Requirement Specification (SRS), serta pengujian kualitas perangkat lunak secara internal maupun eksternal.\nMemiliki wawasan mengenai berbagai testing tools seperti JMeter, Postman, dan Selenium WebDriver, serta test management tools seperti Jira, Trello, TestNG, dan Qase.\nMemahami konsep penilaian kualitas perangkat lunak berdasarkan model McCall dan ISO/IEC 25010.\nDidukung oleh latar belakang Fullstack Web Development, kemampuan analisis, ketelitian, dan perhatian terhadap detail.\nMemiliki antusiasme tinggi untuk mengembangkan kompetensi serta memperoleh pengalaman profesional dalam proses software testing dan quality assurance di lingkungan kerja",
     "contact": {
       "email": "zidanezahran6@gmail.com",
       "phone": "+62 857 9994 4782",
       "linkedin": "https://www.linkedin.com/in/zidane-zahran-lazuar-purnomo-311483299/",
-      "github": "https://github.com/Zdnzahran/portofolio"
+      "github": "https://github.com/Zdnzahran"
     }
   },
   "skills": [
@@ -31,11 +31,7 @@
     },
     {
       "category": "Software Quality Standards",
-      "items": [
-        "McCall Software Quality Model",
-        "ISO/IEC 25010",
-        "Halstead Metrics"
-      ]
+      "items": ["McCall Software Quality Model", "ISO/IEC 25010"]
     },
     {
       "category": "Development & Databases",
@@ -56,7 +52,7 @@
       "id": "sistem-rekap-spp",
       "title": "Sistem Rekap SPP SMPIT Darul Hikmah",
       "period": "Agustus – Oktober 2026",
-      "role": "Fullstack Developer & Software Quality Assurance",
+      "role": "Fullstack Developer & Software Tester",
       "overview": "Digitalisasi dan otomatisasi pengelolaan administrasi pembayaran SPP secara terpusat untuk Kepala Bagian Keuangan sekolah, disertai pengujian menyeluruh berbasis dokumen SRS dan pengujian API.",
       "techStack": [
         "React.js (Vite)",
@@ -67,20 +63,15 @@
         "JMeter"
       ],
       "media": {
-        "thumbnail": "./assets/images/spp-thumbnail.png",
-        "erdDiagram": "./assets/images/spp-erd-diagram.png",
+        "thumbnail": "./assets/images/spp-manual-report.png",
         "screenshots": [
           {
             "caption": "Tampilan Dashboard Rekap Pembayaran SPP",
             "src": "./assets/images/spp-dashboard.png"
           },
           {
-            "caption": "Hasil Eksekusi Load & API Testing di JMeter",
+            "caption": "Hasil Eksekusi API Testing di JMeter",
             "src": "./assets/images/spp-jmeter-summary.png"
-          },
-          {
-            "caption": "Contoh Dokumentasi Bug Report di Jira/Trello",
-            "src": "./assets/images/spp-bug-report.png"
           }
         ],
         "demoGif": "./assets/gifs/spp-e2e-flow.gif"
@@ -88,23 +79,22 @@
       "qaArtifacts": {
         "srsDocument": "./assets/docs/SRS-Sistem-Rekap-SPP.pdf",
         "testPlanAndCasesSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_TEST_CASE",
-        "bugReportSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_BUG_REPORT",
         "jmeterHtmlReport": "./reports/spp-jmeter-dashboard/SPPDH%20laporan%20uji%20API-jmeter/index.html",
-        "jmeterTestPlanFile": "./assets/qa-files/spp-api-crud-test.jmx",
-        "githubRepo": "https://github.com/USERNAME_GITHUB_ANDA/sistem-rekap-spp-qa"
+        "jmeterTestPlanFile": "./assets/qa-files/jmeter-spp-test.jmx",
+        "githubRepo": "https://github.com/Zdnzahran/SPP-SMPIT-Darul-Hikmah"
       },
       "highlights": [
-        "Menyusun dokumen formal Software Requirements Specification (SRS) dan Entity-Relationship Diagram (ERD) sebagai acuan validasi fitur.",
+        "Menyusun dokumen formal Software Requirements Specification (SRS) sebagai acuan validasi fitur.",
         "Melaksanakan pengujian manual end-to-end pada alur pencatatan pembayaran, validasi tagihan, dan rekapitulasi laporan keuangan.",
         "Menguji performa dan fungsionalitas CRUD seluruh endpoint RESTful API menggunakan Apache JMeter."
       ]
     },
     {
       "id": "js-conciseness-analyzer",
-      "title": "JavaScript Conciseness Analyzer (VS Code Extension)",
+      "title": "Pengembangan dan Pengujian Ekstensi JavaScript Conciseness Analyzer",
       "period": "Januari – Mei 2026",
       "role": "Creator & Static Analysis QA Engineer",
-      "overview": "Ekstensi Visual Studio Code untuk mengukur kualitas internal dan keringkasan kode JavaScript berdasarkan McCall Software Quality Factor serta Halstead Metrics. Telah meraih lebih dari 1.200 unduhan di Open VSX Registry.",
+      "overview": "Ekstensi Visual Studio Code untuk mengukur kualitas internal dan keringkasan kode JavaScript berdasarkan McCall Software Quality Factor. Telah meraih lebih dari 1.200 unduhan di Open VSX Registry.",
       "techStack": [
         "JavaScript (ES6+)",
         "VS Code Extension API",
@@ -117,54 +107,61 @@
           {
             "caption": "Hasil Analisis Skor Keringkasan Kode di Panel VS Code",
             "src": "./assets/images/js-analyzer-output.png"
-          },
-          {
-            "caption": "Perbandingan Perhitungan Manual vs Output Ekstensi",
-            "src": "./assets/images/js-analyzer-validation-table.png"
           }
         ],
         "demoGif": "./assets/gifs/js-analyzer-demo.gif"
       },
       "qaArtifacts": {
-        "openVsxMarketplaceUrl": "https://open-vsx.org/extension/USERNAME_ANDA/javascript-conciseness-analyzer",
-        "validationSpreadsheet": "https://docs.google.com/spreadsheets/d/GANTI_ID_SPREADSHEET_VALIDASI_METRIK",
-        "testDatasetRepo": "https://github.com/USERNAME_GITHUB_ANDA/js-conciseness-test-samples",
-        "githubRepo": "https://github.com/USERNAME_GITHUB_ANDA/javascript-conciseness-analyzer"
+        "openVsxMarketplaceUrl": "https://open-vsx.org/extension/SahabatSapi/js-conciseness-analyzer",
+        "githubRepo": "https://github.com/Zdnzahran/js-conciseness-analyzer"
       },
       "highlights": [
         "Mengimplementasikan parsing Abstract Syntax Tree (AST) menggunakan Acorn untuk mengekstrak operator dan operan JavaScript secara akurat.",
+        "Sistem sudah lolos Usability menggunakan System Usability Scale (SUS) dengan skor 74,14 yang masuk kedalam kategori Good berdasarkan Adjective Ratings.",
+        "Sistem memiliki tingkat akurasi perbandingan sebesar 99,99% diantara hasil perhitungan manual dan ekstensi.",
         "Melakukan white-box testing dengan berbagai sampel kode (edge cases) untuk memverifikasi akurasi rumus Halstead Metrics dan skor McCall."
       ]
     },
     {
-      "id": "qa-automation-sandbox",
-      "title": "QA Automation & API Testing Showcase",
+      "id": "blazedemo-load-testing",
+      "title": "Load Testing pada BlazeDemo",
       "period": "2026",
-      "role": "QA Automation Engineer",
-      "overview": "Kumpulan skrip pengujian otomatis UI dan API untuk mendemonstrasikan penerapan Selenium WebDriver, Postman, dan TestNG dalam alur pengujian regresi.",
-      "techStack": ["Selenium WebDriver", "Java", "TestNG", "Postman", "Qase"],
+      "role": "Performance Test Engineer",
+      "overview": "Pengujian performa aplikasi demo BlazeDemo menggunakan Apache JMeter untuk mengevaluasi response time, throughput, error rate, dan stabilitas sistem saat permintaan bertambah.",
+      "techStack": [
+        "Apache JMeter",
+        "BlazeDemo",
+        "HTTP Request",
+        "HTML Report",
+        "Performance Testing"
+      ],
       "media": {
-        "thumbnail": "./assets/images/automation-thumbnail.png",
+        "thumbnail": "./assets/images/blazedemo-load-thumbnail.png",
         "screenshots": [
           {
-            "caption": "Struktur Test Suite dan Test Run di Qase",
-            "src": "./assets/images/qase-test-suite.png"
+            "caption": "Thread Group dan konfigurasi skenario load testing",
+            "src": "./assets/images/blazedemo-test-plan.png"
           },
           {
-            "caption": "Hasil Eksekusi Assertion API di Postman",
-            "src": "./assets/images/postman-test-results.png"
+            "caption": "Hasil eksekusi load testing pada Apache JMeter",
+            "src": "./assets/images/blazedemo-summary-report.png"
+          },
+          {
+            "caption": "HTML dashboard hasil pengujian performa",
+            "src": "./assets/images/blazedemo-html-dashboard.png"
           }
         ],
-        "demoGif": "./assets/gifs/selenium-automation-run.gif"
+        "demoGif": "./assets/gifs/blazedemo-load-testing.gif"
       },
       "qaArtifacts": {
-        "postmanCollectionJson": "./assets/qa-files/api-test-collection.postman_collection.json",
-        "testngHtmlReport": "./reports/testng-report/index.html",
-        "seleniumScriptRepo": "https://github.com/USERNAME_GITHUB_ANDA/selenium-testng-showcase"
+        "jmeterTestPlanFile": "./assets/qa-files/blazedemo-load-test.jmx",
+        "jmeterHtmlReport": "./reports/blazedemo-load-report/index.html",
+        "githubRepo": "https://github.com/USERNAME_GITHUB_ANDA/blazedemo-load-testing"
       },
       "highlights": [
-        "Mengotomatiskan skenario uji fungsional web menggunakan Selenium WebDriver dan TestNG.",
-        "Membangun koleksi pengujian API otomatis dengan skrip assertion status code, struktur JSON, dan response time di Postman."
+        "Menyusun skenario load testing untuk alur pencarian penerbangan dan pemesanan tiket pada aplikasi BlazeDemo.",
+        "Mengatur Thread Group, HTTP Request, dan assertion untuk mensimulasikan lalu lintas pengguna secara bertahap.",
+        "Menganalisis response time, throughput, error percentage, dan performa sistem melalui HTML Dashboard Report JMeter."
       ]
     }
   ],
