@@ -70,11 +70,14 @@
             "src": "./assets/images/spp-dashboard.png"
           },
           {
+            "caption": "Hasil Pengujian Manual",
+            "src": "./assets/images/spp-manual-test.png"
+          },
+          {
             "caption": "Hasil Eksekusi API Testing di JMeter",
             "src": "./assets/images/spp-jmeter-summary.png"
           }
-        ],
-        "demoGif": "./assets/gifs/spp-e2e-flow.gif"
+        ]
       },
       "qaArtifacts": {
         "srsDocument": "./assets/docs/SRS-Sistem-Rekap-SPP.pdf",
@@ -143,11 +146,7 @@
             "src": "./assets/images/blazedemo-test-plan.png"
           },
           {
-            "caption": "Hasil eksekusi load testing pada Apache JMeter",
-            "src": "./assets/images/blazedemo-summary-report.png"
-          },
-          {
-            "caption": "HTML dashboard hasil pengujian performa",
+            "caption": "HTML dashboard hasil Load Testing",
             "src": "./assets/images/blazedemo-html-dashboard.png"
           }
         ],
@@ -155,13 +154,12 @@
       },
       "qaArtifacts": {
         "jmeterTestPlanFile": "./assets/qa-files/blazedemo-load-test.jmx",
-        "jmeterHtmlReport": "./reports/blazedemo-load-report/index.html",
-        "githubRepo": "https://github.com/USERNAME_GITHUB_ANDA/blazedemo-load-testing"
+        "jmeterHtmlReport": "./reports/blazedemo-load-report/index.html"
       },
       "highlights": [
-        "Menyusun skenario load testing untuk alur pencarian penerbangan dan pemesanan tiket pada aplikasi BlazeDemo.",
-        "Mengatur Thread Group, HTTP Request, dan assertion untuk mensimulasikan lalu lintas pengguna secara bertahap.",
-        "Menganalisis response time, throughput, error percentage, dan performa sistem melalui HTML Dashboard Report JMeter."
+        "Menyusun skenario load testing sebanyak 100 pengguna untuk alur pencarian penerbangan dan pemesanan tiket pada aplikasi BlazeDemo.",
+        "Menggunakan Uniform Random Timer dan Ramp-up agar simulasi pengujian terasa lebih nyata dan bervariasi.",
+        "Mengatur Thread Group, HTTP Request, dan assertion untuk mensimulasikan lalu lintas pengguna secara bertahap."
       ]
     }
   ],
