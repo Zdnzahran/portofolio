@@ -137,7 +137,6 @@
         "Performance Testing"
       ],
       "media": {
-        "thumbnail": "./assets/images/blazedemo-load-thumbnail.png",
         "screenshots": [
           {
             "caption": "Thread Group dan konfigurasi skenario load testing",

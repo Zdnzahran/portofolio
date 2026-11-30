@@ -53,14 +53,14 @@ function renderHero(p, meta) {
     .filter(Boolean)
     .join("");
   $("hero").innerHTML = `
-    <h1>${esc(p.fullName)}</h1>
-    ${p.avatarImage ? img(p.avatarImage, "Foto " + p.fullName, "hero__avatar") : ""}
-    <div class="hero__details">
+    <div>
+      <h1>${esc(p.fullName)}</h1>
       <p class="hero__headline">${esc(p.headline)}</p>
       <p>${esc(p.summary)}</p>
       <p class="meta">${esc(p.location)}</p>
       <div class="actions">${links}</div>
-    </div>`;
+    </div>
+    ${p.avatarImage ? img(p.avatarImage, "Foto " + p.fullName, "hero__avatar") : ""}`;
   document.title = meta.title;
   $("brand").textContent = p.fullName.split(" ").slice(0, 2).join(" ");
 }
