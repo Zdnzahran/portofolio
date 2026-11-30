@@ -154,7 +154,7 @@
       },
       "qaArtifacts": {
         "jmeterTestPlanFile": "./assets/qa-files/blazedemo-load-test.jmx",
-        "jmeterHtmlReport": "./reports/blazedemo-load-report/index.html"
+        "jmeterHtmlReport": "./reports/Blaze-Jmeter/report/index.html"
       },
       "highlights": [
         "Menyusun skenario load testing sebanyak 100 pengguna untuk alur pencarian penerbangan dan pemesanan tiket pada aplikasi BlazeDemo.",
