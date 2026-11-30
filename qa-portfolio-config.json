@@ -63,7 +63,6 @@
         "JMeter"
       ],
       "media": {
-        "thumbnail": "./assets/images/spp-manual-report.png",
         "screenshots": [
           {
             "caption": "Tampilan Dashboard Rekap Pembayaran SPP",
@@ -105,7 +104,6 @@
         "Acorn AST Parser"
       ],
       "media": {
-        "thumbnail": "./assets/images/js-analyzer-thumbnail.png",
         "screenshots": [
           {
             "caption": "Hasil Analisis Skor Keringkasan Kode di Panel VS Code",
