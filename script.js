@@ -30,6 +30,11 @@ const ARTIFACT_LABELS = {
   seleniumScriptRepo: "Skrip Selenium",
 };
 
+const HIDDEN_CAPTIONS = new Set([
+  "Hasil eksekusi load testing pada Apache JMeter",
+  "Demo alur aplikasi",
+]);
+
 const list = (items = []) =>
   `<ul class="chips">${items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`;
 const img = (src, alt, cls = "") =>
@@ -48,14 +53,14 @@ function renderHero(p, meta) {
     .filter(Boolean)
     .join("");
   $("hero").innerHTML = `
-    <div>
-      <h1>${esc(p.fullName)}</h1>
+    <h1>${esc(p.fullName)}</h1>
+    ${p.avatarImage ? img(p.avatarImage, "Foto " + p.fullName, "hero__avatar") : ""}
+    <div class="hero__details">
       <p class="hero__headline">${esc(p.headline)}</p>
       <p>${esc(p.summary)}</p>
       <p class="meta">${esc(p.location)}</p>
       <div class="actions">${links}</div>
-    </div>
-    ${p.avatarImage ? img(p.avatarImage, "Foto " + p.fullName, "hero__avatar") : ""}`;
+    </div>`;
   document.title = meta.title;
   $("brand").textContent = p.fullName.split(" ").slice(0, 2).join(" ");
 }
@@ -75,16 +80,20 @@ function renderProject(pr) {
       : []),
     ...(m.screenshots || []),
   ]
-    .map(
-      (s) =>
-        `<figure>${img(s.src, s.caption, "zoom")}<figcaption>${esc(s.caption)}</figcaption></figure>`,
-    )
+    .map((s) => {
+      const caption = (s.caption || "").trim();
+      const figcaption =
+        caption && !HIDDEN_CAPTIONS.has(caption)
+          ? `<figcaption>${esc(caption)}</figcaption>`
+          : "";
+      return `<figure>${img(s.src, s.caption, "zoom")}${figcaption}</figure>`;
+    })
     .join("");
 
   return `
   <article class="project" id="${esc(pr.id)}">
-    ${m.thumbnail ? img(m.thumbnail, "Tampilan proyek " + pr.title, "project__thumb") : ""}
     <h3>${esc(pr.title)}</h3>
+    ${m.thumbnail ? img(m.thumbnail, "Tampilan proyek " + pr.title, "project__thumb") : ""}
     <p class="meta">${esc(pr.role)} &middot; ${esc(pr.period)}</p>
     <p>${esc(pr.overview)}</p>
     ${list(pr.techStack)}
